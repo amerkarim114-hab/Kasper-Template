@@ -259,10 +259,8 @@
       if (!mail.value || !mail.checkValidity()) { setStatus(status, "Please add a valid email address.", false); mail.focus(); return; }
       if (message.value.trim().length < 5) { setStatus(status, "Please write a short message.", false); message.focus(); return; }
 
-      var subject = encodeURIComponent("Message from " + name.value.trim());
-      var body = encodeURIComponent(message.value.trim() + "\n\nFrom: " + name.value.trim() + " <" + mail.value + ">");
-      window.location.href = "mailto:amerkarimahmed114@gmail.com?subject=" + subject + "&body=" + body;
-      setStatus(status, "Opening your mail app with the message filled in.", true);
+      setStatus(status, "Thanks, " + name.value.trim() + ". This is a demo form, so nothing is sent.", true);
+      contactForm.reset();
     });
   }
 
