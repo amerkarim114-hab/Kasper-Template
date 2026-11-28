@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amer Karim — Creative Studio</title>
+<meta name="description" content="Amer Karim — a creative studio template for design, branding and front-end work.">
+<meta name="author" content="Amer Karim">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Cpath d='M18 46 L32 16 L46 46' stroke='%23ff5a3c' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Amer Karim, home">
+      <span class="brand-mark" aria-hidden="true">AK</span>
+      <span class="brand-name">Amer Karim</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span class="sr">Menu</span>
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="glow glow-a" aria-hidden="true"></div>
+    <div class="glow glow-b" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Creative studio template</p>
+      <h1>We design brands<br>that <em>feel</em> alive.</h1>
+      <p class="lede">A clean, fast, responsive starting point for a studio site: services, selected work, pricing and a contact block, all in plain HTML, CSS and JavaScript.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="#services">What we do</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Built with</dt><dd>HTML · CSS · JS</dd></div>
+        <div><dt>Layout</dt><dd>Fully responsive</dd></div>
+        <div><dt>Weight</dt><dd>No frameworks</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>Everything a launch needs</h2>
+        <p class="section-sub">Four focused services, each one written to be swapped for the real thing.</p>
+      </header>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l6-1.5 9.5-9.5a2.1 2.1 0 0 0-3-3L7 15.5 4 20z"/><path d="M14.5 5.5l4 4"/></svg>
+          </span>
+          <h3>Brand &amp; identity</h3>
+          <p>Logo systems, type scales and colour rules that stay consistent across every screen and every print run.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg>
+          </span>
+          <h3>Web design</h3>
+          <p>Layouts built from a grid, tuned for readability, and checked at every breakpoint before they ship.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6M13 4l-2 16"/></svg>
+          </span>
+          <h3>Front-end build</h3>
+          <p>Hand-written markup and CSS, a small JavaScript layer, and no dependency you did not ask for.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          </span>
+          <h3>Ongoing care</h3>
+          <p>Performance passes, accessibility fixes and small content edits after launch, without a rebuild each time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="work">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Twelve pieces, one grid</h2>
+        <p class="section-sub">Filter the grid below. Every tile is drawn with CSS gradients, so the template carries no image files.</p>
+      </header>
+
+      <div class="filters" role="tablist" aria-label="Filter work">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="chip" data-filter="brand" role="tab" aria-selected="false">Brand</button>
+        <button class="chip" data-filter="web" role="tab" aria-selected="false">Web</button>
+        <button class="chip" data-filter="print" role="tab" aria-selected="false">Print</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <figure class="tile t1" data-cat="brand"><figcaption><strong>Northline</strong><span>Identity system</span></figcaption></figure>
+        <figure class="tile t2" data-cat="web"><figcaption><strong>Layered</strong><span>Product site</span></figcaption></figure>
+        <figure class="tile t3" data-cat="print"><figcaption><strong>Paper Moon</strong><span>Editorial</span></figcaption></figure>
+        <figure class="tile t4" data-cat="web"><figcaption><strong>Signal</strong><span>Dashboard UI</span></figcaption></figure>
+        <figure class="tile t5" data-cat="brand"><figcaption><strong>Ember</strong><span>Packaging</span></figcaption></figure>
+        <figure class="tile t6" data-cat="print"><figcaption><strong>Fold</strong><span>Poster series</span></figcaption></figure>
+        <figure class="tile t7" data-cat="web"><figcaption><strong>Quiet Hours</strong><span>Booking flow</span></figcaption></figure>
+        <figure class="tile t8" data-cat="brand"><figcaption><strong>Atlas Type</strong><span>Wordmark</span></figcaption></figure>
+        <figure class="tile t9" data-cat="print"><figcaption><strong>Grain</strong><span>Book cover</span></figcaption></figure>
+        <figure class="tile t10" data-cat="web"><figcaption><strong>Field Notes</strong><span>Blog theme</span></figcaption></figure>
+        <figure class="tile t11" data-cat="brand"><figcaption><strong>Halo</strong><span>Brand guide</span></figcaption></figure>
+        <figure class="tile t12" data-cat="print"><figcaption><strong>Low Tide</strong><span>Menu design</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Studio numbers">
+    <div class="wrap stats-grid">
+      <div><span class="num" data-count="128">0</span><span class="label">Projects shipped</span></div>
+      <div><span class="num" data-count="42">0</span><span class="label">Happy clients</span></div>
+      <div><span class="num" data-count="9">0</span><span class="label">Years designing</span></div>
+      <div><span class="num" data-count="100" data-suffix="%">0</span><span class="label">Hand-coded</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">About</p>
+        <h2>Small studio, short chain</h2>
+        <p>This template is the studio page I use as a base: one page, one grid, a short list of services, and a contact block that goes straight to an inbox.</p>
+        <p>It is written by hand, so every section can be edited without hunting through a build step. Colours, spacing and type sit in a handful of CSS variables at the top of the stylesheet.</p>
+        <ul class="ticks">
+          <li>Semantic markup and real heading order</li>
+          <li>Keyboard-friendly navigation and visible focus</li>
+          <li>Reduced-motion support</li>
+          <li>No tracking scripts, no cookie banner</li>
+        </ul>
+      </div>
+      <div class="about-panel">
+        <h3>Stack</h3>
+        <ul class="stack">
+          <li><span>HTML5</span><span class="bar"><i style="--v:96%"></i></span></li>
+          <li><span>CSS3</span><span class="bar"><i style="--v:92%"></i></span></li>
+          <li><span>JavaScript</span><span class="bar"><i style="--v:85%"></i></span></li>
+          <li><span>Accessibility</span><span class="bar"><i style="--v:88%"></i></span></li>
+        </ul>
+        <p class="panel-note">Same three files power the whole page: <code>index.html</code>, <code>style.css</code>, <code>main.js</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>
+        <p>“The page loads in one round trip and still looks like it cost money.”</p>
+        <cite>Client note, brand launch</cite>
+      </blockquote>
+      <blockquote>
+        <p>“Edits take minutes because nothing is hidden behind a build.”</p>
+        <cite>Client note, product site</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section alt" id="pricing">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Three ways to start</h2>
+        <p class="section-sub">Placeholder numbers, ready to be replaced with real ones.</p>
+      </header>
+      <div class="plans">
+        <article class="plan">
+          <h3>Single page</h3>
+          <p class="price">$450<span>/ one page</span></p>
+          <ul>
+            <li>One-page site</li>
+            <li>Mobile and desktop layouts</li>
+            <li>Contact form hookup</li>
+            <li>One revision round</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Choose single page</a>
+        </article>
+        <article class="plan featured">
+          <p class="tag">Most picked</p>
+          <h3>Studio site</h3>
+          <p class="price">$1,200<span>/ up to six pages</span></p>
+          <ul>
+            <li>Everything in single page</li>
+            <li>Work grid and case pages</li>
+            <li>Basic SEO and sitemap</li>
+            <li>Three revision rounds</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Choose studio site</a>
+        </article>
+        <article class="plan">
+          <h3>Retainer</h3>
+          <p class="price">$300<span>/ month</span></p>
+          <ul>
+            <li>Monthly content edits</li>
+            <li>Performance check</li>
+            <li>Accessibility fixes</li>
+            <li>Priority replies</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Choose retainer</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Tell me what you are building</h2>
+        <p class="section-sub">Short briefs get the fastest answer. Include a deadline if you have one.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:amerkarimahmed114@gmail.com">amerkarimahmed114@gmail.com</a></li>
+          <li><span>Location</span>Cairo, Egypt</li>
+          <li><span>Reply time</span>Within one working day</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="brief">Brief</label>
+        <textarea id="brief" name="brief" rows="5" required></textarea>
+        <button class="btn btn-primary" type="submit">Send brief</button>
+        <p class="form-note" id="formNote" role="status">The form checks the fields, then opens your mail app with the brief filled in.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="foot-brand">Amer Karim</p>
+    <p class="foot-note">Template written by hand with HTML, CSS and JavaScript.</p>
+    <p class="foot-year">&copy; <span id="year">2026</span> Amer Karim. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="main.js"></script>
+</body>
+</html>
