@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kasper-template-one-snowy.vercel.app/sitemap.xml
